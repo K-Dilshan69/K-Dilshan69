@@ -20,7 +20,6 @@ I'm passionate about technology, programming, networking and cybersecurity. I en
 
 ### 🛠️ Technical Skills
 
-- **Networking:** Computer Networking, Cisco Packet Tracer
 - **Operating Systems:** Windows, Linux
 - **Programming:** Python Basics, HTML, CSS
 - **Tools:** Git, GitHub, VS Code, intellij
